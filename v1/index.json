@@ -1,0 +1,31 @@
+{
+  "catalog": {
+    "schema": 1,
+    "channel": "raven-next/stable",
+    "revision": 1797127664083,
+    "expires": 1812679664083,
+    "plugins": [
+      {
+        "id": "books",
+        "name": "自托管书架",
+        "version": "1.0.1",
+        "api": 1,
+        "kind": "novel",
+        "sha256": "d0dd3de4487502e8b8a41224cef5b29b477f848a09ad61a40629984657601e5d",
+        "size": 3227,
+        "signature": "MEUCIQCxsGm5dmDaVD+CkI3OeT5/GJBE8ugHZTfa221kwbAukwIgakNkKnCNwfva4ljnhO7str1YvhlCsooyIgFTEGOS45Q="
+      },
+      {
+        "id": "linovelib",
+        "name": "哔哩轻小说",
+        "version": "1.0.0",
+        "api": 1,
+        "kind": "novel",
+        "sha256": "4c1846aab5292d9fdf72b4a8244dee0539a8f51cf5c1b90de857c2facc675b41",
+        "size": 322860,
+        "signature": "MEUCIQCJDIpaQZrKYuicFQbVVz4LREoBkBiYy6iCQ3n3JpgwcAIgSnNsRW7JAnqJIb0G4U+ACFYSerqvcciizLpjpjYul9o="
+      }
+    ]
+  },
+  "signature": "MEUCIGfTixpzF1t6OK5/ht+yO5ok5/sR4mCzddbv+11+B37nAiEA0a45ft61mlDd64dN9FDiMZFp6JdYWOG9j7UF7llYln4="
+}
