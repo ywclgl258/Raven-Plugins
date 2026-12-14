@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "revision": 1,
+  "revision": 2,
   "entries": [
     {
       "id": "hanime1",
@@ -75,9 +75,9 @@
     {
       "id": "javguru",
       "status": "active",
-      "version": 1,
+      "version": 2,
       "entry": "com.raven.app.sites.video.JavGuruSitePlugin",
-      "sha256": "3b03a08dfc2c5aabb26c982ca7da7df979af5c3f9fb07ce30fc0445a76e0a21b"
+      "sha256": "bd8deeb15f898653fcfd56925cfc17e8ffdb8f51913da6329c1b3bfd7c3e79a8"
     },
     {
       "id": "xasiat",
