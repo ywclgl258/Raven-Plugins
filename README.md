@@ -1,5 +1,7 @@
 # 渡鸦 · Raven Next 站点插件
 
+> **Android 版**请前往[Android 站点插件通道和开源入口](android/README.md)。下文仅适用于 Raven Next。
+
 这里存放 Raven Next 自托管服务可加载的官方站点插件。客户端通过服务使用这些插件，无需在手机上安装脚本。这里不提供 Android 安装包或媒体内容。
 
 | 站点 | 功能 |
