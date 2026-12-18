@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "revision": 7,
+  "revision": 8,
   "entries": [
     {
       "id": "hanime1",
@@ -300,7 +300,7 @@
     },
     {
       "id": "coserslove",
-      "status": "active",
+      "status": "retired",
       "version": 3,
       "entry": "com.raven.app.sites.gallery.CosersloveSitePlugin",
       "sha256": "4f532d22127cd6b5b13198d1ce75c173e3e157ebebb02ff452af2c485b75109c"
