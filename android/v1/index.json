@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "revision": 10,
+  "revision": 12,
   "entries": [
     {
       "id": "hanime1",
       "status": "active",
-      "version": 6,
+      "version": 7,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.video.HanimeSitePlugin",
       "sha256": "ce34c06d14a8f2ecfbc73fdd8fa11a79ac8a73c06cdd8921f55d3182c0b3a49e"
@@ -13,7 +13,7 @@
     {
       "id": "r34v",
       "status": "active",
-      "version": 6,
+      "version": 7,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.video.R34vSitePlugin",
       "sha256": "62328959b262dc570165f2b3bec4df5f0dadcfc80a90ff2ac2a402d0f24f107a"
@@ -21,7 +21,7 @@
     {
       "id": "iwara",
       "status": "active",
-      "version": 5,
+      "version": 6,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.video.IwaraSitePlugin",
       "sha256": "99672b1b0629a55d82800b2fef71ea06bf9c55328526659328e6ab3e2d06e029"
@@ -29,7 +29,7 @@
     {
       "id": "missav",
       "status": "active",
-      "version": 6,
+      "version": 7,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.video.MissavSitePlugin",
       "sha256": "ce34c06d14a8f2ecfbc73fdd8fa11a79ac8a73c06cdd8921f55d3182c0b3a49e"
@@ -37,7 +37,7 @@
     {
       "id": "rouvideo",
       "status": "active",
-      "version": 6,
+      "version": 7,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.video.RouvideoSitePlugin",
       "sha256": "a0fe7907a781011e272c8fc33ca5128948f521ace0d0f51eb46c10ccd8a38041"
@@ -45,7 +45,7 @@
     {
       "id": "pornhub",
       "status": "active",
-      "version": 6,
+      "version": 7,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.video.PornhubSitePlugin",
       "sha256": "ce34c06d14a8f2ecfbc73fdd8fa11a79ac8a73c06cdd8921f55d3182c0b3a49e"
@@ -53,7 +53,7 @@
     {
       "id": "hohoj",
       "status": "active",
-      "version": 6,
+      "version": 8,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.video.HohojSitePlugin",
       "sha256": "d5ed0c3c331ff031046b1fa337ffde59a6c54d2e4569b3ecd9d42f73afa3a6db"
@@ -61,7 +61,7 @@
     {
       "id": "leakgallery",
       "status": "active",
-      "version": 5,
+      "version": 6,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.video.LeakGallerySitePlugin",
       "sha256": "63715be937688f7ba57d7beca57ea66da8499ba1a73afbf93ab19fc16d624781"
@@ -69,7 +69,7 @@
     {
       "id": "javmenu",
       "status": "active",
-      "version": 6,
+      "version": 7,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.video.JavMenuSitePlugin",
       "sha256": "f863ace78ac999a6cc2c2f435fcf97fc3c0bef9a86f6c6c6583fd97a7cc57ea5"
@@ -77,7 +77,7 @@
     {
       "id": "javguru",
       "status": "active",
-      "version": 6,
+      "version": 7,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.video.JavGuruSitePlugin",
       "sha256": "51b080cb3f5a221ebfea1e950b46c8b0d7b449c45f3da8a16218658c48140df7"
@@ -85,7 +85,7 @@
     {
       "id": "xasiat",
       "status": "active",
-      "version": 6,
+      "version": 7,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.video.XasiatSitePlugin",
       "sha256": "f49c72e68d5efc3451f668c9082ba685aee51be241cc2d5c88f5b1db9ef3c9e7"
@@ -93,7 +93,7 @@
     {
       "id": "huazidm",
       "status": "active",
-      "version": 2,
+      "version": 3,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.video.HuaziSitePlugin",
       "sha256": "b025155d090321fed2d9f7d3e1dfa10ed6919b0266067fd07a2c6713f4558bec"
@@ -101,7 +101,7 @@
     {
       "id": "mxfuns",
       "status": "active",
-      "version": 2,
+      "version": 3,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.video.MxFunsSitePlugin",
       "sha256": "0af16963a8e4477a6f8b9a3e25e55193368bef8e981a11d9086a1cda5634dad5"
@@ -109,7 +109,7 @@
     {
       "id": "ehentai",
       "status": "active",
-      "version": 5,
+      "version": 6,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.comic.EhentaiSitePlugin",
       "sha256": "faf6a6537269f11ad1ba5ed0c98beb902c854172ce2bdd7f99f647d8318e1fe9"
@@ -117,7 +117,7 @@
     {
       "id": "exhentai",
       "status": "active",
-      "version": 5,
+      "version": 6,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.comic.ExhentaiSitePlugin",
       "sha256": "4975e5a72e40c410e166e5881a2b7c84b36235c24357b7a525f43135bd6c60a3"
@@ -125,7 +125,7 @@
     {
       "id": "nhentai",
       "status": "active",
-      "version": 5,
+      "version": 6,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.comic.NhentaiSitePlugin",
       "sha256": "a2127248e27773df0486a93548df48d2e0a769b1d79daa33cb55dae37337d9c4"
@@ -133,7 +133,7 @@
     {
       "id": "hitomi",
       "status": "active",
-      "version": 5,
+      "version": 6,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.comic.HitomiSitePlugin",
       "sha256": "4ea6ec3cf2409f5f5818246758372e247e290ae19cb189328bea569e1369882c"
@@ -141,7 +141,7 @@
     {
       "id": "wnacg",
       "status": "active",
-      "version": 5,
+      "version": 6,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.comic.WnacgSitePlugin",
       "sha256": "e37f4b8ab7163b0208199364954bc0bd88a1410a170afd69f0bcf375a7095036"
@@ -149,7 +149,7 @@
     {
       "id": "jmcomic",
       "status": "active",
-      "version": 5,
+      "version": 6,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.comic.JmcomicSitePlugin",
       "sha256": "f7961eb630a2667d7a8456063494e78c335f8f160f2d4ee459f6ab3322b09988"
@@ -157,7 +157,7 @@
     {
       "id": "mangacopy",
       "status": "active",
-      "version": 7,
+      "version": 8,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.comic.MangacopySitePlugin",
       "sha256": "5b361df17945da991f95bbab69afe424bafe09a3672fb31f1ca2b63fb6336185"
@@ -165,7 +165,7 @@
     {
       "id": "relamanhua",
       "status": "active",
-      "version": 6,
+      "version": 7,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.comic.RelamanhuaSitePlugin",
       "sha256": "704d4d24ec058e14d17f958cf2e28a71765c27298402028583e944fdfd272c7c"
@@ -173,7 +173,7 @@
     {
       "id": "manwa2",
       "status": "active",
-      "version": 5,
+      "version": 6,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.comic.Manwa2SitePlugin",
       "sha256": "294656a46a0f32fc7fc50d2fe6d455dde5a466c9d25f1a11d269502b0c2dca21"
@@ -181,7 +181,7 @@
     {
       "id": "baozimh",
       "status": "active",
-      "version": 5,
+      "version": 6,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.comic.BaozimhSitePlugin",
       "sha256": "92e38e1a10e5eeccca2e31083d712fe5a9ed9a920c134f4504c5caba261962de"
@@ -189,7 +189,7 @@
     {
       "id": "hipmh",
       "status": "active",
-      "version": 5,
+      "version": 6,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.comic.HipmhSitePlugin",
       "sha256": "7d93ec79b0e3df5bc1f5ae73c6cd692f2b15864669278f4221dfb7aff9b06e6c"
@@ -197,7 +197,7 @@
     {
       "id": "guazimanhua",
       "status": "active",
-      "version": 6,
+      "version": 7,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.comic.GuazimanhuaSitePlugin",
       "sha256": "8644018cf09cb55f39466aaf02dd772fa181c156da48e0de9d05ee6f7bdacbe5"
@@ -205,7 +205,7 @@
     {
       "id": "4khd",
       "status": "active",
-      "version": 5,
+      "version": 6,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.gallery.FourKhdSitePlugin",
       "sha256": "606efd2f36281efb04789f24e7f4b1288ef9e2a9f7574d89d9edd8aff5ee48f8"
@@ -213,7 +213,7 @@
     {
       "id": "everia",
       "status": "active",
-      "version": 5,
+      "version": 6,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.gallery.EveriaSitePlugin",
       "sha256": "1ebb55c637c006d6648a215d88bb5239a11607e4be0ecfc2fdf5433db6fe4b78"
@@ -221,7 +221,7 @@
     {
       "id": "4kup",
       "status": "active",
-      "version": 5,
+      "version": 6,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.gallery.FourKupSitePlugin",
       "sha256": "1500a8e91760333d66ce7b1c6cd775ccefd8f357070f74686d6eaf224c31a1da"
@@ -229,7 +229,7 @@
     {
       "id": "galleryepic",
       "status": "active",
-      "version": 5,
+      "version": 6,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.gallery.GalleryEpicSitePlugin",
       "sha256": "211acb21fcd544c4dbe6c276bbcfd22e6b1683f60a8e1a46bf11a02d0f57489d"
@@ -237,7 +237,7 @@
     {
       "id": "cosplaytele",
       "status": "active",
-      "version": 5,
+      "version": 6,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.gallery.CosplayteleSitePlugin",
       "sha256": "4bc5e2d40683044a380af95a3d8f265025b5c2d898f9ef0e4f3cc666e00d841f"
@@ -245,7 +245,7 @@
     {
       "id": "foamgirl",
       "status": "active",
-      "version": 5,
+      "version": 6,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.gallery.FoamGirlSitePlugin",
       "sha256": "bbd66c419f85b4b05ff19ab52bd41f2978f4a80c93d7f42ee653fde68cb92cda"
@@ -253,7 +253,7 @@
     {
       "id": "xxcosplay",
       "status": "active",
-      "version": 5,
+      "version": 6,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.gallery.XxCosplaySitePlugin",
       "sha256": "78ab528d7dca4c2f78b05ede8d60bb6c60fc341591a04915a7e4f3573262e229"
@@ -261,7 +261,7 @@
     {
       "id": "coswives",
       "status": "active",
-      "version": 5,
+      "version": 6,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.gallery.CoswivesSitePlugin",
       "sha256": "b9c801891db358c81118325ccee9fe8b94cc5a1be8211e7016ba18b5776d0cf3"
@@ -269,7 +269,7 @@
     {
       "id": "cosblay",
       "status": "active",
-      "version": 5,
+      "version": 6,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.gallery.CosblaySitePlugin",
       "sha256": "936c0a3df3bec782c1bd4d271e6263a51f6218bf6eec149c27c68516ed9b8a1e"
@@ -277,7 +277,7 @@
     {
       "id": "buondua",
       "status": "active",
-      "version": 5,
+      "version": 6,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.gallery.BuonDuaSitePlugin",
       "sha256": "33df71ca9b00f61a5f3d8d710f4998e8b25dc4b0bc061a6b938c737955f3ee29"
@@ -285,7 +285,7 @@
     {
       "id": "pixibb",
       "status": "active",
-      "version": 5,
+      "version": 6,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.gallery.PixiBBSitePlugin",
       "sha256": "7506bf48bc48d68606f902e833cb8e6dbde79a60ab7772f20be2ea89ce4234f1"
@@ -293,7 +293,7 @@
     {
       "id": "asmr100",
       "status": "active",
-      "version": 5,
+      "version": 6,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.audio.Asmr100SitePlugin",
       "sha256": "217150e8bf308e00d71fb17889a05dc550881d1346b4c8d60b7a6ee610a65ba6"
@@ -301,7 +301,7 @@
     {
       "id": "linovelib",
       "status": "active",
-      "version": 5,
+      "version": 6,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.novel.LinovelibSitePlugin",
       "sha256": "39a32d34b70d5437c5595f65f99cc184934481f844b3703cb752ddf80db99308"
@@ -309,7 +309,7 @@
     {
       "id": "copynovel",
       "status": "active",
-      "version": 6,
+      "version": 7,
       "minHostVersion": 61,
       "entry": "com.raven.app.sites.novel.CopynovelSitePlugin",
       "sha256": "e83da270f279c7c60e76d3e323da54cff4591460a6ac7d38bf9dd599a5583d5e"
@@ -329,5 +329,5 @@
       "sha256": "7c1154cf6ca37ff9a864b4cae1dcf38c704e14804baecf4a23ed46abc082ff38"
     }
   ],
-  "workerSha256": "87ac50914f529e9af3b262fb62207658cf8322aaa2e02e239f5de44cc257e878"
+  "workerSha256": "a6007dd7015f633d08e73fa9d5562cea56f238552eeec9d99b57d4d508f93093"
 }
